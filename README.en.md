@@ -10,21 +10,17 @@ This page is laid out like a castle, out of love for Castlevania: Symphony of th
 
 <br>
 
-<p align="center">
-  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="The castle library: bookcases up to the ceiling, gothic windows full of moonlight, and a brass automaton scanning a barcode at the desk."></a>
-</p>
-
 ## Library: [Farabi](https://github.com/order-afk/farabi)
 
 School library management and a reading platform for students. It runs on the school's own network without internet, and was written with old 3–4 GB RAM computers in mind. It lends books by barcode, prints QR shelf labels and keeps each student's reading journal.
 
 Built with TypeScript, Fastify and PostgreSQL. Licensed under AGPL-3.0. The interface is in Turkish.
 
-<br>
-
 <p align="center">
-  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="The castle chapel: an organ whose pipes are arranged like a sound wave, stained glass, and a confession box with a voice coming through its lattice. Letters from different alphabets rise from the open book in the middle."></a>
+  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="The castle library: bookcases up to the ceiling, gothic windows full of moonlight, and a brass automaton scanning a barcode at the desk."></a>
 </p>
+
+<br>
 
 ## Chapel: [Prosona](https://github.com/order-afk/prosona)
 
@@ -32,17 +28,21 @@ In a confession box you only hear a voice, and what is said stays inside. Proson
 
 Built with Kotlin and Jetpack Compose. Licensed under GPL-3.0. [Download the latest release](https://github.com/order-afk/prosona/releases/latest).
 
-<br>
-
 <p align="center">
-  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="The castle colosseum: a giant tube television in the middle of the arena, with skeletons, knights and a cat in the stands. In the best seat, two old people in an armchair change the channel with a remote."></a>
+  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="The castle chapel: an organ whose pipes are arranged like a sound wave, stained glass, and a confession box with a voice coming through its lattice. Letters from different alphabets rise from the open book in the middle."></a>
 </p>
+
+<br>
 
 ## Colosseum: [Etona](https://github.com/order-afk/etona)
 
 This is where the castle watches things live. Etona is a simple, ad-free live TV app for Android phones, tablets and TV boxes. Designed with big buttons so older relatives can use it comfortably, and tuned for devices with 2 GB of RAM.
 
 Built with Kotlin, Jetpack Compose and Media3.
+
+<p align="center">
+  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="The castle colosseum: a giant tube television in the middle of the arena, with skeletons, knights and a cat in the stands. In the best seat, two old people in an armchair change the channel with a remote."></a>
+</p>
 
 <br>
 

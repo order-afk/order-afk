@@ -10,21 +10,17 @@ Bu sayfa, Castlevania: Symphony of the Night sevgisiyle bir şato gibi kuruldu. 
 
 <br>
 
-<p align="center">
-  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="Şatonun kütüphanesi: tavana kadar kitaplıklar, ay ışığı alan gotik pencereler ve masada barkod okuyan pirinç bir otomat."></a>
-</p>
-
 ## Kütüphane: [Farabi](https://github.com/order-afk/farabi)
 
 Okul kütüphanesi yönetimi ve öğrenci okuma platformu. Okulun kendi ağında, internet olmadan çalışır; 3–4 GB RAM'li eski bilgisayarlar düşünülerek yazıldı. Barkodla ödünç verir, QR'lı raf etiketi basar, öğrencinin okuma günlüğünü tutar.
 
 TypeScript, Fastify ve PostgreSQL ile yazıldı. Lisansı AGPL-3.0.
 
-<br>
-
 <p align="center">
-  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="Şatonun şapeli: boruları ses dalgası biçiminde dizilmiş bir org, vitraylar ve kafesinden ses yayılan bir günah çıkarma kabini. Ortadaki açık kitaptan farklı alfabelerden harfler yükseliyor."></a>
+  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="Şatonun kütüphanesi: tavana kadar kitaplıklar, ay ışığı alan gotik pencereler ve masada barkod okuyan pirinç bir otomat."></a>
 </p>
+
+<br>
 
 ## Şapel: [Prosona](https://github.com/order-afk/prosona)
 
@@ -32,17 +28,21 @@ Günah çıkarma kabininde yalnızca sesi duyarsın, konuşulan da içeride kal�
 
 Kotlin ve Jetpack Compose ile yazıldı. Lisansı GPL-3.0. [Son sürümü indir](https://github.com/order-afk/prosona/releases/latest).
 
-<br>
-
 <p align="center">
-  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="Şatonun kolezyumu: arenanın ortasında dev bir tüplü televizyon, tribünlerde iskeletler, şövalyeler ve bir kedi. En iyi yerde, koltukta oturan iki yaşlı kumandayla kanal değiştiriyor."></a>
+  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="Şatonun şapeli: boruları ses dalgası biçiminde dizilmiş bir org, vitraylar ve kafesinden ses yayılan bir günah çıkarma kabini. Ortadaki açık kitaptan farklı alfabelerden harfler yükseliyor."></a>
 </p>
+
+<br>
 
 ## Kolezyum: [Etona](https://github.com/order-afk/etona)
 
 Şatoda canlı yayın burada izlenir. Etona; Android telefon, tablet ve TV kutuları için sade, reklamsız bir canlı TV uygulaması. Aile büyükleri de rahat kullansın diye büyük düğmelerle tasarlandı, 2 GB RAM'li cihazlara göre ayarlandı.
 
 Kotlin, Jetpack Compose ve Media3 ile yazıldı.
+
+<p align="center">
+  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="Şatonun kolezyumu: arenanın ortasında dev bir tüplü televizyon, tribünlerde iskeletler, şövalyeler ve bir kedi. En iyi yerde, koltukta oturan iki yaşlı kumandayla kanal değiştiriyor."></a>
+</p>
 
 <br>
 
