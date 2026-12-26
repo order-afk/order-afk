@@ -1,57 +1,81 @@
-<p align="right">Türkçe | <a href="README.en.md">English</a></p>
+<p align="right">English | <a href="README.tr.md">Türkçe</a></p>
 
 <p align="center">
-  <img src="assets/taht-odasi.gif" width="840" alt="Piksel art taht odası: dolunayın vurduğu gotik pencerenin önünde, tahta yan uzanmış pelerinli bir gezgin kitap okuyor. Aşağıda kimsenin başında olmadığı eski bir bilgisayarda afk yazıyor, imleç yanıp sönüyor. Üstte order-afk yazısı.">
+  <img src="assets/taht-odasi.gif" width="840" alt="Pixel art throne room: in front of a gothic window with a full moon, a cloaked traveller lies sideways across the throne, reading. Below, an old computer with nobody at it shows the word afk and a blinking cursor. The name order-afk is written above.">
 </p>
 
-İngilizce öğretmenliği öğrencisiyim. Kalan zamanımda kitap okutan, kitap dinleten, kütüphane işleten araçlar yapıyorum. Eski ve mütevazı cihazlarda da çalışsınlar diye uğraşıyorum.
+I'm studying to be an English teacher. In my spare time I build small tools for reading, listening, watching and finding the way, and I try to keep them running on old, modest devices.
 
-Bu sayfa, Castlevania: Symphony of the Night sevgisiyle bir şato gibi kuruldu. Tahttaki benim, klavye aşağıda. Her oda bir proje, resme tıklayınca kapısı açılır.
+This page is laid out like a castle, out of love for Castlevania: Symphony of the Night. That's me on the throne; the keyboard is down there. Every room is a project. Click a picture to open its door.
 
 <br>
 
-## Kütüphane: [Farabi](https://github.com/order-afk/farabi)
+## Library: [Farabi](https://github.com/order-afk/farabi)
 
-Okul kütüphanesi yönetimi ve öğrenci okuma platformu. Okulun kendi ağında, internet olmadan çalışır; 3–4 GB RAM'li eski bilgisayarlar düşünülerek yazıldı. Barkodla ödünç verir, QR'lı raf etiketi basar, öğrencinin okuma günlüğünü tutar.
+School library management and a reading platform for students. It runs on the school's own network without internet, and was written with old 3–4 GB RAM computers in mind. It lends books by barcode, prints QR shelf labels and keeps each student's reading journal.
 
-TypeScript, Fastify ve PostgreSQL ile yazıldı. Lisansı AGPL-3.0.
-
-<p align="center">
-  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="Şatonun kütüphanesi: tavana kadar kitaplıklar, ay ışığı alan gotik pencereler ve masada barkod okuyan pirinç bir otomat."></a>
-</p>
-
-<br>
-
-## Şapel: [Prosona](https://github.com/order-afk/prosona)
-
-Günah çıkarma kabininde yalnızca sesi duyarsın, konuşulan da içeride kalır. Prosona da öyle çalışır: kendi EPUB ve PDF'lerini 22 dilde sesli okur, sesi telefonun içinde üretir, internet izni bile istemez. Reklam, hesap ve satın alma yok.
-
-Kotlin ve Jetpack Compose ile yazıldı. Lisansı GPL-3.0. [Son sürümü indir](https://github.com/order-afk/prosona/releases/latest).
+Built with TypeScript, Fastify and PostgreSQL. Licensed under AGPL-3.0. The interface is in Turkish.
 
 <p align="center">
-  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="Şatonun şapeli: boruları ses dalgası biçiminde dizilmiş bir org, vitraylar ve kafesinden ses yayılan bir günah çıkarma kabini. Ortadaki açık kitaptan farklı alfabelerden harfler yükseliyor."></a>
+  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="The castle library: bookcases up to the ceiling, gothic windows full of moonlight, and a brass automaton scanning a barcode at the desk."></a>
 </p>
 
 <br>
 
-## Kolezyum: [Etona](https://github.com/order-afk/etona)
+## Chapel: [Prosona](https://github.com/order-afk/prosona)
 
-Şatoda canlı yayın burada izlenir. Etona; Android telefon, tablet ve TV kutuları için sade, reklamsız bir canlı TV uygulaması. Aile büyükleri de rahat kullansın diye büyük düğmelerle tasarlandı, 2 GB RAM'li cihazlara göre ayarlandı.
+In a confession box you only hear a voice, and what is said stays inside. Prosona works the same way: it reads your own EPUBs and PDFs aloud in 22 languages, makes the voice on the phone, and doesn't even ask for internet permission. No ads, no account, nothing to buy.
 
-Kotlin, Jetpack Compose ve Media3 ile yazıldı.
+Built with Kotlin and Jetpack Compose. Licensed under GPL-3.0. [Download the latest release](https://github.com/order-afk/prosona/releases/latest).
 
 <p align="center">
-  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="Şatonun kolezyumu: arenanın ortasında dev bir tüplü televizyon, tribünlerde iskeletler, şövalyeler ve bir kedi. En iyi yerde, koltukta oturan iki yaşlı kumandayla kanal değiştiriyor."></a>
+  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="The castle chapel: an organ whose pipes are arranged like a sound wave, stained glass, and a confession box with a voice coming through its lattice. Letters from different alphabets rise from the open book in the middle."></a>
 </p>
 
 <br>
 
-## Envanter
+## Colosseum: [Etona](https://github.com/order-afk/etona)
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Eşya | Ne işe yarıyor |
+This is where the castle watches things live. Etona is a simple, ad-free app for Turkish live TV on Android phones, tablets and TV boxes. Its big buttons are there so older relatives can use it comfortably, and it's tuned for devices with 2 GB of RAM. The channel list lives in [etona-data](https://github.com/order-afk/etona-data), so it can change without a new version of the app.
+
+Built with Kotlin, Jetpack Compose and Media3. Licensed under GPL-3.0. [Download the latest release](https://github.com/order-afk/etona/releases/latest).
+
+<p align="center">
+  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="The castle colosseum: a giant tube television in the middle of the arena, with skeletons, knights and a cat in the stands. In the best seat, two old people in an armchair change the channel with a remote."></a>
+</p>
+
+<br>
+
+## Clock Tower: [Wrenvox](https://github.com/order-afk/wrenvox)
+
+The bell hangs in one place, but every room hears it. Wrenvox will do the same on Android: one light, fully offline Turkish voice that navigation apps, TalkBack and everything else on the device can share. It is being measured on a tablet with 2 GB of RAM, so that it runs well there first.
+
+The scaffolding is still up, and there is nothing to install yet. Licensed under Apache-2.0.
+
+<p align="center">
+  <a href="https://github.com/order-afk/wrenvox"><img src="assets/saat-kulesi.gif" width="840" alt="The castle clock tower: turning gears, a huge clock face with the moon behind it, and a swinging bronze bell sending out rings of sound. A tiny wren sings on the beam above. On the right, scaffolding, a ladder and a gear still hanging from its rope."></a>
+</p>
+
+<br>
+
+## Underground Caverns: [bt-gps-deck](https://github.com/order-afk/bt-gps-deck)
+
+You can't see the sky from down here. A tablet without GPS has the same problem, so the bat looks up and tells the ferryman where they are: a phone sends its position over Bluetooth, and the tablet turns into a car navigation screen with [Organic Maps](https://organicmaps.app). Neither app can use the internet.
+
+Built with Kotlin and Jetpack Compose. Still being tested on the real devices.
+
+<p align="center">
+  <a href="https://github.com/order-afk/bt-gps-deck"><img src="assets/yeralti.gif" width="840" alt="The caverns under the castle: a bat under a gap in the rock, where the moon shows, sends signals to a boat on dark water. On the boat, a hooded ferryman stands by a screen with a map and a route."></a>
+</p>
+
+<br>
+
+## Inventory
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | What it does |
 |:-:|---|---|
-| <img src="assets/kirbac.png" width="60" alt="Kırbaç ikonu"> | **Kırbaç**<br>Kotlin, Jetpack Compose | Ana silahım. Prosona ve Etona bununla yazıldı. |
-| <img src="assets/hancer.png" width="60" alt="Hançer ikonu"> | **Hançer**<br>TypeScript, Fastify | Hafif ve hızlı. Farabi bununla yazıldı. |
-| <img src="assets/hac.png" width="60" alt="Haç bumerang ikonu"> | **Haç bumerang**<br>PostgreSQL | Giden geri döner. Farabi'de ödünç verilen kitapların kaydını tutar. |
-| <img src="assets/pelerin.png" width="60" alt="Pelerin ikonu"> | **Pelerin**<br>Pardus | Her gün üstümde. Bilgisayarımda kullandığım sistem. |
-| <img src="assets/buyu-kitabi.png" width="60" alt="Büyü kitabı ikonu"> | **Büyü kitabı**<br>Edimbilim, uygulamalı dilbilim, ölçme ve değerlendirme | Sözle iş görme sanatı. Okulda öğrendiğim asıl büyü bu. |
+| <img src="assets/kirbac.png" width="60" alt="Whip icon"> | **Whip**<br>Kotlin, Jetpack Compose | My main weapon. Prosona, Etona and bt-gps-deck are written with it. |
+| <img src="assets/hancer.png" width="60" alt="Dagger icon"> | **Dagger**<br>TypeScript, Fastify | Light and fast. Farabi is written with it. |
+| <img src="assets/hac.png" width="60" alt="Cross boomerang icon"> | **Cross boomerang**<br>PostgreSQL | What goes out comes back. It keeps track of the books lent in Farabi. |
+| <img src="assets/pelerin.png" width="60" alt="Cloak icon"> | **Cloak**<br>Pardus Linux | I wear it every day. It's the system on my computer. |
+| <img src="assets/buyu-kitabi.png" width="60" alt="Spellbook icon"> | **Spellbook**<br>Pragmatics, applied linguistics, educational measurement | The art of doing things with words. The real magic I study. |
