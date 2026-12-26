@@ -106,9 +106,9 @@ for x in (KX+3,KX+32): c.rect(x,114,3,8,'wood',3,1); c.rect(x,114,1,8,'wood',4.6
 c.rect(KX+6,115,26,2,'wood',1.8,1)
 c.rect(KX+5,90,28,19,'moon',2.6,1); c.rect(KX+5,90,28,1,'moon',4.6,1); c.rect(KX+5,90,1,19,'moon',4,1); c.rect(KX+32,90,1,19,'moon',1,1); c.rect(KX+5,107,28,2,'moon',1.4,1); c.rect(KX+12,109,14,1,'moon',1,1)
 # ---- name ----------------------------------------------------------------------------
-ft=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fonts','jacquard-24.ttf'),43)
-im=Image.new('L',(W,H),0); dr=ImageDraw.Draw(im); dr.fontmode='1'; dr.text((12,6),'order-afk',255,font=ft)
-T=np.array(im)>0; ys,xs=np.where(T); TB=(xs.min(),ys.min(),xs.max(),ys.max())
+ft=ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fonts','goudy-text.otf'),54)
+im=Image.new('L',(W,H),0); dr=ImageDraw.Draw(im); dr.text((13,41),'order-afk',255,font=ft,anchor='ls')
+T=np.array(im)>88; ys,xs=np.where(T); TB=(xs.min(),ys.min(),xs.max(),ys.max())
 def dil(m):
     o=m.copy()
     for dx,dy in [(1,0),(-1,0),(0,1),(0,-1)]: o|=np.roll(m,(dy,dx),(0,1))

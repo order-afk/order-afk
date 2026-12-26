@@ -1,12 +1,12 @@
 """Draws every picture on the profile page.
 
-    pip install pillow numpy
+    pip install pillow numpy fonttools
     python3 tools/build.py            # all of them, into assets/
     python3 tools/build.py saat-kulesi  # just one
 """
 import os,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import rooms,castle,depths,throne,items
+import rooms,castle,depths,throne,items,titles
 from px import save
 
 OUT=os.environ.get('OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','assets')
@@ -25,9 +25,10 @@ SCENES={
     'saat-kulesi': room(depths.tower),
     'yeralti': room(depths.caverns),
 }
-want=sys.argv[1:] or [*SCENES,'items']
+want=sys.argv[1:] or [*SCENES,'items','yazi']
 for name in want:
     if name=='items': items.build(OUT)
+    elif name=='yazi': titles.build(OUT)
     else:
         frame,n,start=SCENES[name]()
         save([frame((f+start)%n) for f in range(n)],f'{OUT}/{name}.gif')
