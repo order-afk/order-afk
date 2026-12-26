@@ -48,10 +48,10 @@ Kotlin, Jetpack Compose ve Media3 ile yazıldı.
 
 ## Envanter
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Eşya | Nerede işe yarıyor |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Eşya | Ne işe yarıyor |
 |:-:|---|---|
-| <img src="assets/kilic.png" width="48" alt="Kılıç"> | Kotlin, Jetpack Compose | Prosona ve Etona |
-| <img src="assets/asa.png" width="48" alt="Asa"> | TypeScript, Fastify | Farabi |
-| <img src="assets/sandik.png" width="48" alt="Sandık"> | PostgreSQL, Docker | Farabi'nin verisi ve kurulumu |
-| <img src="assets/fener.png" width="48" alt="Fener"> | Pardus | Günlük kullandığım sistem |
-| <img src="assets/parsomen.png" width="48" alt="Parşömen"> | Edimbilim, uygulamalı dilbilim, ölçme ve değerlendirme | Dersler ve sınıf |
+| <img src="assets/kirbac.png" width="60" alt="Kırbaç ikonu"> | **Kırbaç**<br>Kotlin, Jetpack Compose | Ana silahım. Prosona ve Etona bununla yazıldı. |
+| <img src="assets/hancer.png" width="60" alt="Hançer ikonu"> | **Hançer**<br>TypeScript, Fastify | Hafif ve hızlı. Farabi bununla yazıldı. |
+| <img src="assets/hac.png" width="60" alt="Haç bumerang ikonu"> | **Haç bumerang**<br>PostgreSQL | Giden geri döner. Farabi'de ödünç verilen kitapların kaydını tutar. |
+| <img src="assets/pelerin.png" width="60" alt="Pelerin ikonu"> | **Pelerin**<br>Pardus | Her gün üstümde. Bilgisayarımda kullandığım sistem. |
+| <img src="assets/buyu-kitabi.png" width="60" alt="Büyü kitabı ikonu"> | **Büyü kitabı**<br>Edimbilim, uygulamalı dilbilim, ölçme ve değerlendirme | Sözle iş görme sanatı. Okulda öğrendiğim asıl büyü bu. |

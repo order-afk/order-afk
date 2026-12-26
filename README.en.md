@@ -48,10 +48,10 @@ Built with Kotlin, Jetpack Compose and Media3.
 
 ## Inventory
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Where it helps |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | What it does |
 |:-:|---|---|
-| <img src="assets/kilic.png" width="48" alt="Sword"> | Kotlin, Jetpack Compose | Prosona and Etona |
-| <img src="assets/asa.png" width="48" alt="Staff"> | TypeScript, Fastify | Farabi |
-| <img src="assets/sandik.png" width="48" alt="Chest"> | PostgreSQL, Docker | Farabi's data and setup |
-| <img src="assets/fener.png" width="48" alt="Lantern"> | Pardus Linux | The system I use every day |
-| <img src="assets/parsomen.png" width="48" alt="Scroll"> | Pragmatics, applied linguistics, educational measurement | Courses and the classroom |
+| <img src="assets/kirbac.png" width="60" alt="Whip icon"> | **Whip**<br>Kotlin, Jetpack Compose | My main weapon. Prosona and Etona are written with it. |
+| <img src="assets/hancer.png" width="60" alt="Dagger icon"> | **Dagger**<br>TypeScript, Fastify | Light and fast. Farabi is written with it. |
+| <img src="assets/hac.png" width="60" alt="Cross boomerang icon"> | **Cross boomerang**<br>PostgreSQL | What goes out comes back. It keeps track of the books lent in Farabi. |
+| <img src="assets/pelerin.png" width="60" alt="Cloak icon"> | **Cloak**<br>Pardus Linux | I wear it every day. It's the system on my computer. |
+| <img src="assets/buyu-kitabi.png" width="60" alt="Spellbook icon"> | **Spellbook**<br>Pragmatics, applied linguistics, educational measurement | The art of doing things with words. The real magic I study. |
