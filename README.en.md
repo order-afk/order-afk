@@ -1,0 +1,57 @@
+<p align="right"><a href="README.md">Türkçe</a> | English</p>
+
+<p align="center">
+  <img src="assets/taht-odasi.gif" width="840" alt="Pixel art throne room: in front of a gothic window with a full moon, a cloaked traveller lies sideways across the throne, reading. Below, an old computer with nobody at it shows the word afk and a blinking cursor. The name order-afk is written above.">
+</p>
+
+I'm studying to be an English teacher. In the time that's left I build tools for reading books, listening to them and running libraries, and I try to keep them working on old, modest devices.
+
+This page is laid out like a castle, out of love for Castlevania: Symphony of the Night. That's me on the throne; the keyboard is down there. Every room is a project. Click a picture to open its door.
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/order-afk/farabi"><img src="assets/kutuphane.gif" width="840" alt="The castle library: bookcases up to the ceiling, gothic windows full of moonlight, and a brass automaton scanning a barcode at the desk."></a>
+</p>
+
+## Library: [Farabi](https://github.com/order-afk/farabi)
+
+School library management and a reading platform for students. It runs on the school's own network without internet, and was written with old 3–4 GB RAM computers in mind. It lends books by barcode, prints QR shelf labels and keeps each student's reading journal.
+
+Built with TypeScript, Fastify and PostgreSQL. Licensed under AGPL-3.0. The interface is in Turkish.
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/order-afk/prosona"><img src="assets/sapel.gif" width="840" alt="The castle chapel: an organ whose pipes are arranged like a sound wave, stained glass, and a confession box with a voice coming through its lattice. Letters from different alphabets rise from the open book in the middle."></a>
+</p>
+
+## Chapel: [Prosona](https://github.com/order-afk/prosona)
+
+In a confession box you only hear a voice, and what is said stays inside. Prosona works the same way: it reads your own EPUBs and PDFs aloud in 22 languages, makes the voice on the phone, and doesn't even ask for internet permission. No ads, no account, nothing to buy.
+
+Built with Kotlin and Jetpack Compose. Licensed under GPL-3.0. [Download the latest release](https://github.com/order-afk/prosona/releases/latest).
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/order-afk/etona"><img src="assets/kolezyum.gif" width="840" alt="The castle colosseum: a giant tube television in the middle of the arena, with skeletons, knights and a cat in the stands. In the best seat, two old people in an armchair change the channel with a remote."></a>
+</p>
+
+## Colosseum: [Etona](https://github.com/order-afk/etona)
+
+This is where the castle watches things live. Etona is a simple, ad-free live TV app for Android phones, tablets and TV boxes. Designed with big buttons so older relatives can use it comfortably, and tuned for devices with 2 GB of RAM.
+
+Built with Kotlin, Jetpack Compose and Media3.
+
+<br>
+
+## Inventory
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Item | Where it helps |
+|:-:|---|---|
+| <img src="assets/kilic.png" width="48" alt="Sword"> | Kotlin, Jetpack Compose | Prosona and Etona |
+| <img src="assets/asa.png" width="48" alt="Staff"> | TypeScript, Fastify | Farabi |
+| <img src="assets/sandik.png" width="48" alt="Chest"> | PostgreSQL, Docker | Farabi's data and setup |
+| <img src="assets/fener.png" width="48" alt="Lantern"> | Pardus Linux | The system I use every day |
+| <img src="assets/parsomen.png" width="48" alt="Scroll"> | Pragmatics, applied linguistics, educational measurement | Courses and the classroom |
