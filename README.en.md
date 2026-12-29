@@ -8,7 +8,7 @@
   <img src="assets/taht-odasi.gif" width="840" alt="Pixel art throne room: in front of a gothic window with a full moon, a cloaked traveller lies sideways across the throne, reading. Below, an old computer with nobody at it shows the word afk and a blinking cursor. The name order-afk is written above.">
 </p>
 
-I study English Language Teaching at university. In my spare time I build small tools for reading, listening, watching and finding the way, and I try to keep them running on old, modest devices.
+I'm into language, books and old devices. In my spare time I build small tools for reading, listening, watching and finding the way, and I try to keep them running on modest hardware.
 
 This page is laid out like a castle, out of love for Castlevania: Symphony of the Night. That's me on the throne; the keyboard is down there. Every room is a project. Click a picture to open its door.
 
@@ -82,4 +82,4 @@ Built with Kotlin and Jetpack Compose. Still being tested on the real devices.
 | <img src="assets/hancer.png" width="60" alt="Dagger icon"> | **Dagger**<br>TypeScript, Fastify | Light and fast. Farabi is written with it. |
 | <img src="assets/hac.png" width="60" alt="Cross boomerang icon"> | **Cross boomerang**<br>PostgreSQL | What goes out comes back. It keeps track of the books lent in Farabi. |
 | <img src="assets/pelerin.png" width="60" alt="Cloak icon"> | **Cloak**<br>Pardus Linux | I wear it every day. It's the system on my computer. |
-| <img src="assets/buyu-kitabi.png" width="60" alt="Spellbook icon"> | **Spellbook**<br>Pragmatics, applied linguistics, educational measurement | The art of doing things with words. The real magic I study. |
+| <img src="assets/buyu-kitabi.png" width="60" alt="Spellbook icon"> | **Spellbook**<br>Linguistics, pragmatics | The art of doing things with words. The magic I'm most curious about. |
