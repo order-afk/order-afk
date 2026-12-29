@@ -8,7 +8,7 @@
   <img src="assets/taht-odasi.gif" width="840" alt="Piksel art taht odası: dolunayın vurduğu gotik pencerenin önünde, tahta yan uzanmış pelerinli bir gezgin kitap okuyor. Aşağıda, başında kimsenin olmadığı eski bir bilgisayarda afk yazıyor, imleç yanıp sönüyor. Üstte order-afk yazısı.">
 </p>
 
-İngilizce Öğretmenliği bölümünde okuyorum. Boş vakitlerimde okumayı, dinlemeyi, izlemeyi ve yol bulmayı kolaylaştıran küçük uygulamalar yapıyorum. Eski, mütevazı cihazlarda da rahat çalışsınlar diye uğraşıyorum.
+Dile, kitaplara ve eski cihazlara meraklıyım. Boş vakitlerimde okumayı, dinlemeyi, izlemeyi ve yol bulmayı kolaylaştıran küçük uygulamalar yapıyorum. Mütevazı cihazlarda da rahat çalışsınlar diye uğraşıyorum.
 
 Castlevania: Symphony of the Night'ı çok sevdiğim için bu sayfayı bir şato gibi kurdum. Tahtta oturan benim, klavye aşağıda kaldı. Her oda bir proje; resme tıkla, kapısı açılsın.
 
@@ -82,4 +82,4 @@ Kotlin ve Jetpack Compose ile yazıldı. Gerçek cihazlarda denemesi sürüyor.
 | <img src="assets/hancer.png" width="60" alt="Hançer ikonu"> | **Hançer**<br>TypeScript, Fastify | Hafif ve hızlı. Farabi bununla yazıldı. |
 | <img src="assets/hac.png" width="60" alt="Haç bumerang ikonu"> | **Haç bumerang**<br>PostgreSQL | Giden geri döner. Farabi'de ödünç verilen kitapların kaydını tutar. |
 | <img src="assets/pelerin.png" width="60" alt="Pelerin ikonu"> | **Pelerin**<br>Pardus | Her gün üstümde. Bilgisayarımda kullandığım sistem. |
-| <img src="assets/buyu-kitabi.png" width="60" alt="Büyü kitabı ikonu"> | **Büyü kitabı**<br>Edimbilim, uygulamalı dilbilim, ölçme ve değerlendirme | Sözle iş görme sanatı. Okulda öğrendiğim asıl büyü bu. |
+| <img src="assets/buyu-kitabi.png" width="60" alt="Büyü kitabı ikonu"> | **Büyü kitabı**<br>Dilbilim, edimbilim | Sözle iş görme sanatı. En çok merak ettiğim büyü bu. |
