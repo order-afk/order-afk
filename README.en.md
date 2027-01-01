@@ -64,9 +64,9 @@ The scaffolding is still up, and there is nothing to install yet. Licensed under
 
 <h2><a href="https://github.com/order-afk/bt-gps-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yazi/yeralti-en-koyu.svg"><img src="assets/yazi/yeralti-en.svg" width="459" alt="Underground Caverns: bt-gps-deck"></picture></a></h2>
 
-You can't see the sky from down here. A tablet without GPS has the same problem, so the bat looks up and tells the ferryman where they are: a phone sends its position over Bluetooth, and the tablet turns into a car navigation screen with [Organic Maps](https://organicmaps.app). Neither app can use the internet.
+You can't see the sky from down here. A tablet without GPS has the same problem, so the bat looks up and tells the ferryman where they are: a phone sends its position over Bluetooth, and the tablet turns into a car navigation screen with offline maps in [Organic Maps](https://organicmaps.app), Turkish eSpeak NG voice guidance, and an optional companion internet radio app. Neither the phone nor the tablet app has internet permission.
 
-Built with Kotlin and Jetpack Compose. Still being tested on the real devices.
+Built with Kotlin and Jetpack Compose. Licensed under GPL-3.0. [Download the latest release](https://github.com/order-afk/bt-gps-deck/releases/latest).
 
 <p align="center">
   <a href="https://github.com/order-afk/bt-gps-deck"><img src="assets/yeralti.gif" width="840" alt="The caverns under the castle: a bat under a gap in the rock, where the moon shows, sends signals to a boat on dark water. On the boat, a hooded ferryman stands by a screen with a map and a route."></a>
