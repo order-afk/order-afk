@@ -64,9 +64,9 @@ Kotlin, Jetpack Compose ve Media3 ile yazıldı. Lisansı GPL-3.0. [Son sürüm�
 
 <h2><a href="https://github.com/order-afk/bt-gps-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yazi/yeralti-tr-koyu.svg"><img src="assets/yazi/yeralti-tr.svg" width="425" alt="Yeraltı Mağaraları: bt-gps-deck"></picture></a></h2>
 
-Buradan gökyüzü görünmez. GPS'i olmayan tabletin derdi de aynı; o yüzden yukarıya yarasa bakar, nerede olduklarını kayıkçıya o söyler. Telefon konumunu Bluetooth'la gönderir, tablet de [Organic Maps](https://organicmaps.app) ile araç navigasyonuna dönüşür. İki uygulama da internete çıkamaz.
+Buradan gökyüzü görünmez. GPS'i olmayan tabletin derdi de aynı; o yüzden yukarıya yarasa bakar, nerede olduklarını kayıkçıya o söyler. Telefon konumunu Bluetooth'la gönderir, tablet de [Organic Maps](https://organicmaps.app) ile çevrimdışı haritalı bir araç navigasyonuna dönüşür; Türkçe eSpeak NG sesli yönlendirme ve isteğe bağlı bir internet radyosu eşlikçisi de var. Telefon ve tablet uygulamalarının internet izni yoktur.
 
-Kotlin ve Jetpack Compose ile yazıldı. Gerçek cihazlarda denemesi sürüyor.
+Kotlin ve Jetpack Compose ile yazıldı. Lisansı GPL-3.0. [Son sürümü indir](https://github.com/order-afk/bt-gps-deck/releases/latest).
 
 <p align="center">
   <a href="https://github.com/order-afk/bt-gps-deck"><img src="assets/yeralti.gif" width="840" alt="Şatonun altındaki mağaralar: ayın göründüğü bir kaya yarığının altındaki yarasa, karanlık sudaki kayığa sinyal gönderiyor. Kayıkta başlıklı bir kayıkçı, yanında harita ve rota gösteren bir ekran var."></a>
