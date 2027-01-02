@@ -1129,10 +1129,26 @@ EXPECTED_REPO_SLUGS = (
     "bt-gps-deck",
 )
 
+EXPECTED_ROOM_SLUG_TO_GIF = {
+    "farabi": "kutuphane.gif",
+    "prosona": "sapel.gif",
+    "etona": "kolezyum.gif",
+    "wrenvox": "saat-kulesi.gif",
+    "bt-gps-deck": "yeralti.gif",
+}
+
 IMG_TAG_RE = re.compile(r'<img\b[^>]*>', re.IGNORECASE)
 ATTR_RE = re.compile(r'\b(src|width|alt)\s*=\s*"([^"]*)"', re.IGNORECASE)
 TILE_LINK_RE = re.compile(
     r'<a\s+href="([^"]+)">\s*<img\s+src="assets/yazi/btn-([a-z0-9-]+)-(tr|en)\.svg"\s+width="(\d+)"',
+    re.IGNORECASE,
+)
+ROOM_HEADING_RE = re.compile(
+    r'<h2\s+id="([a-z0-9-]+)">\s*<a\s+href="([^"]+)">\s*<img\s+src="assets/yazi/[^"]+\.svg"',
+    re.IGNORECASE,
+)
+GIF_LINK_RE = re.compile(
+    r'<a\s+href="([^"]+)">\s*<img\s+src="assets/([a-z0-9-]+\.gif)"',
     re.IGNORECASE,
 )
 
@@ -1211,15 +1227,15 @@ def validate_readmes(
                         f"{readme_name}: '{src}' width=\"{width_str}\" does not match SVG width=\"{actual_w}\""
                     )
 
-        # Verify all 5 directory strip links point directly to each GitHub repo
+        # Verify all 5 directory strip tiles link to in-page #<slug> anchors
         tile_matches = TILE_LINK_RE.findall(text)
         found_slugs: list[str] = []
         for href, slug, tile_lang, tile_w in tile_matches:
             found_slugs.append(slug)
-            expected_url = f"https://github.com/order-afk/{slug}"
-            if href != expected_url:
+            expected_anchor = f"#{slug}"
+            if href != expected_anchor:
                 errs.add(
-                    f"{readme_name}: directory tile '{slug}' links to '{href}', expected '{expected_url}'"
+                    f"{readme_name}: directory tile '{slug}' links to '{href}', expected '{expected_anchor}'"
                 )
             if tile_lang != lang:
                 errs.add(
@@ -1233,6 +1249,28 @@ def validate_readmes(
             errs.add(
                 f"{readme_name}: directory strip slugs mismatch: got {found_slugs}, expected {list(EXPECTED_REPO_SLUGS)}"
             )
+
+        # Verify every #<slug> target has a matching <h2 id="<slug>"> linking to its GitHub repo
+        heading_links = dict(ROOM_HEADING_RE.findall(text))
+        for slug in EXPECTED_REPO_SLUGS:
+            expected_url = f"https://github.com/order-afk/{slug}"
+            if slug not in heading_links:
+                errs.add(f"{readme_name}: missing <h2 id=\"{slug}\"> heading anchor")
+            elif heading_links[slug] != expected_url:
+                errs.add(
+                    f"{readme_name}: <h2 id=\"{slug}\"> links to '{heading_links[slug]}', expected '{expected_url}'"
+                )
+
+        # Verify every room GIF links directly to its GitHub repo
+        gif_links = {gif: href for href, gif in GIF_LINK_RE.findall(text)}
+        for slug, gif in EXPECTED_ROOM_SLUG_TO_GIF.items():
+            expected_url = f"https://github.com/order-afk/{slug}"
+            if gif not in gif_links:
+                errs.add(f"{readme_name}: room GIF 'assets/{gif}' is not wrapped in a repo link")
+            elif gif_links[gif] != expected_url:
+                errs.add(
+                    f"{readme_name}: room GIF 'assets/{gif}' links to '{gif_links[gif]}', expected '{expected_url}'"
+                )
 
         # Verify all 5 room GIFs and 5 inventory PNGs are referenced
         for gif in EXPECTED_ROOM_GIFS:
