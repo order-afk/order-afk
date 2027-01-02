@@ -4,23 +4,23 @@
 </p>
 
 Okuma, medya ve navigasyon için yerel çalışan, telemetrisiz ve açık kaynak araçlar geliştiriyorum; hepsi 2–4 GB RAM'li mütevazı cihazlar düşünülerek yazılıyor.<br>
-Castlevania: Symphony of the Night'ı çok sevdiğim için bu sayfayı bir şato haritası gibi kurdum. Açık odalar birer depo, mühürlü kanatlar gelecek işler; kutucuklara ya da resimlere tıkla, kapısı açılsın.
+Castlevania: Symphony of the Night'ı çok sevdiğim için bu sayfayı bir şato haritası gibi kurdum. Açık odalar birer depo, mühürlü kanatlar gelecek işler; kutucuklar aşağıdaki odaya götürür, oda başlığı ve resim depoyu açar.
 
 <p align="center">
   <img src="assets/harita-tr.svg" width="840" alt="PS1 piksel art tarzında order-afk şato haritası: üstte Taht Odası ve yanıp sönen AFK imleci, solda Şapel (Prosona), ortada Kolezyum (Etona) ve etona-data ek odası, sağda Kütüphane (Farabi) ve kilitli Saat Kulesi (Wrenvox [YAPIMDA]), en altta Yeraltı Mağaraları (bt-gps-deck), dört kayıt odası ve mühürlü dört gelecek kanat: Simya Laboratuvarı, Dış Sur, Mahzen ve Katakomplar.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/order-afk/farabi"><img src="assets/yazi/btn-farabi-tr.svg" width="162" alt="Kütüphane: Farabi"></a>
-  <a href="https://github.com/order-afk/prosona"><img src="assets/yazi/btn-prosona-tr.svg" width="162" alt="Şapel: Prosona"></a>
-  <a href="https://github.com/order-afk/etona"><img src="assets/yazi/btn-etona-tr.svg" width="162" alt="Kolezyum: Etona"></a>
-  <a href="https://github.com/order-afk/wrenvox"><img src="assets/yazi/btn-wrenvox-tr.svg" width="162" alt="Saat Kulesi: Wrenvox [YAPIMDA]"></a>
-  <a href="https://github.com/order-afk/bt-gps-deck"><img src="assets/yazi/btn-bt-gps-deck-tr.svg" width="162" alt="Yeraltı Mağaraları: bt-gps-deck"></a>
+  <a href="#farabi"><img src="assets/yazi/btn-farabi-tr.svg" width="162" alt="Kütüphane: Farabi"></a>
+  <a href="#prosona"><img src="assets/yazi/btn-prosona-tr.svg" width="162" alt="Şapel: Prosona"></a>
+  <a href="#etona"><img src="assets/yazi/btn-etona-tr.svg" width="162" alt="Kolezyum: Etona"></a>
+  <a href="#wrenvox"><img src="assets/yazi/btn-wrenvox-tr.svg" width="162" alt="Saat Kulesi: Wrenvox [YAPIMDA]"></a>
+  <a href="#bt-gps-deck"><img src="assets/yazi/btn-bt-gps-deck-tr.svg" width="162" alt="Yeraltı Mağaraları: bt-gps-deck"></a>
 </p>
 
 <br>
 
-<h2><a href="https://github.com/order-afk/farabi"><img src="assets/yazi/kutuphane-tr.svg" width="250" alt="Kütüphane: Farabi"></a></h2>
+<h2 id="farabi"><a href="https://github.com/order-afk/farabi"><img src="assets/yazi/kutuphane-tr.svg" width="250" alt="Kütüphane: Farabi"></a></h2>
 
 Okul kütüphanesini yöneten, öğrencinin okuma serüvenini takip eden bir platform. Okulun kendi ağında, internetsiz çalışır; 3–4 GB RAM'li eski bilgisayarlar düşünülerek yazıldı. Kitabı barkodla ödünç verir, raflara QR'lı etiket basar, her öğrencinin okuma günlüğünü tutar.
 
@@ -32,7 +32,7 @@ Okul kütüphanesini yöneten, öğrencinin okuma serüvenini takip eden bir pla
 
 <br>
 
-<h2><a href="https://github.com/order-afk/prosona"><img src="assets/yazi/sapel-tr.svg" width="218" alt="Şapel: Prosona"></a></h2>
+<h2 id="prosona"><a href="https://github.com/order-afk/prosona"><img src="assets/yazi/sapel-tr.svg" width="218" alt="Şapel: Prosona"></a></h2>
 
 Günah çıkarma kabininde yalnızca sesi duyarsın, konuşulan da içeride kalır. Prosona da öyle: kendi EPUB ve PDF'lerini 22 dilde sesli okur, sesi telefonun içinde üretir, internet izni bile istemez. Reklam yok, hesap açmak yok, satın alınacak bir şey yok.
 
@@ -44,7 +44,7 @@ Günah çıkarma kabininde yalnızca sesi duyarsın, konuşulan da içeride kal�
 
 <br>
 
-<h2><a href="https://github.com/order-afk/etona"><img src="assets/yazi/kolezyum-tr.svg" width="230" alt="Kolezyum: Etona"></a></h2>
+<h2 id="etona"><a href="https://github.com/order-afk/etona"><img src="assets/yazi/kolezyum-tr.svg" width="230" alt="Kolezyum: Etona"></a></h2>
 
 Şatoda canlı ne varsa burada izlenir. Etona; Android telefon, tablet ve TV kutuları için sade, reklamsız bir canlı TV uygulaması. Aile büyükleri de rahat kullansın diye düğmeleri büyük; 2 GB RAM'li cihazlara göre ayarlandı. Kanal listesi ayrı bir depoda, [etona-data](https://github.com/order-afk/etona-data)'da durur; liste yenilenince uygulamayı güncellemek gerekmez.
 
@@ -56,7 +56,7 @@ Günah çıkarma kabininde yalnızca sesi duyarsın, konuşulan da içeride kal�
 
 <br>
 
-<h2><a href="https://github.com/order-afk/wrenvox"><img src="assets/yazi/saat-kulesi-tr.svg" width="388" alt="Saat Kulesi: Wrenvox [YAPIMDA]"></a></h2>
+<h2 id="wrenvox"><a href="https://github.com/order-afk/wrenvox"><img src="assets/yazi/saat-kulesi-tr.svg" width="388" alt="Saat Kulesi: Wrenvox [YAPIMDA]"></a></h2>
 
 Çan tek bir yerde asılıdır ama sesi her odadan duyulur. Wrenvox da Android'de bunu yapacak: navigasyonun, TalkBack'in ve cihazdaki diğer uygulamaların ortaklaşa kullanacağı, hafif ve tamamen çevrimdışı bir Türkçe ses. Ölçümler 2 GB RAM'li bir tablette yapılıyor; iskele henüz sökülmedi, kurulacak bir sürüm yok.
 
@@ -68,7 +68,7 @@ Günah çıkarma kabininde yalnızca sesi duyarsın, konuşulan da içeride kal�
 
 <br>
 
-<h2><a href="https://github.com/order-afk/bt-gps-deck"><img src="assets/yazi/yeralti-tr.svg" width="406" alt="Yeraltı Mağaraları: bt-gps-deck"></a></h2>
+<h2 id="bt-gps-deck"><a href="https://github.com/order-afk/bt-gps-deck"><img src="assets/yazi/yeralti-tr.svg" width="406" alt="Yeraltı Mağaraları: bt-gps-deck"></a></h2>
 
 Buradan gökyüzü görünmez. GPS'i olmayan tabletin derdi de aynı; yukarıya yarasa bakar, nerede olduklarını kayıkçıya o söyler. Telefon konumunu Bluetooth'la gönderir, tablet de [Organic Maps](https://organicmaps.app) ile çevrimdışı haritalı bir araç navigasyonuna dönüşür; Türkçe eSpeak NG sesli yönlendirme ve isteğe bağlı bir internet radyosu eşlikçisi de var. Telefon ve tablet uygulamalarının internet izni yoktur.
 
