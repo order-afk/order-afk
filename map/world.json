@@ -1,0 +1,700 @@
+{
+  "schema_version": "1.0.0",
+  "meta": {
+    "owner": "order-afk",
+    "active_layer": "normal",
+    "supported_layers": ["normal", "inverted"],
+    "title": {
+      "tr": "order-afk — SotN Şato Haritası",
+      "en": "order-afk — SotN Castle Map"
+    },
+    "hud": {
+      "tr": {
+        "header": "ORDER-AFK | ŞATO HARİTASI",
+        "map_stat_prefix": "KEŞİF",
+        "rooms_suffix": "ODA",
+        "layer_label": "NORMAL ŞATO",
+        "footer_right": "YEREL // AÇIK KAYNAK",
+        "legend": {
+          "active": "AKTİF",
+          "wip": "YAPIMDA",
+          "sealed": "MÜHÜRLÜ",
+          "save": "KAYIT",
+          "afk": "AFK"
+        }
+      },
+      "en": {
+        "header": "ORDER-AFK | CASTLE MAP",
+        "map_stat_prefix": "MAP",
+        "rooms_suffix": "ROOMS",
+        "layer_label": "NORMAL CASTLE",
+        "footer_right": "LOCAL-FIRST // OPEN SOURCE",
+        "legend": {
+          "active": "ACTIVE",
+          "wip": "WIP",
+          "sealed": "SEALED",
+          "save": "SAVE",
+          "afk": "AFK"
+        }
+      }
+    }
+  },
+  "viewport": {
+    "logical_width": 420,
+    "logical_height": 244,
+    "scale": 2,
+    "display_width": 840,
+    "display_height": 488,
+    "cell_size": 8,
+    "grid_cols": 48,
+    "grid_rows": 22,
+    "grid_offset_x": 18,
+    "grid_offset_y": 30
+  },
+  "palette": {
+    "void": "#070b14",
+    "grid_line": "#101a30",
+    "active_fill": "#2e56e6",
+    "active_wall": "#e8f0ff",
+    "corridor_fill": "#1a3594",
+    "corridor_wall": "#9ab4e8",
+    "annex_fill": "#2a78e8",
+    "annex_wall": "#e8f0ff",
+    "wip_fill": "#13224e",
+    "wip_hatch": "#1f3775",
+    "wip_wall": "#6c88c4",
+    "locked_door": "#e6b84c",
+    "sealed_fill": "#0a1020",
+    "sealed_wall": "#445a88",
+    "sealed_door": "#5c74a8",
+    "save_fill": "#d92630",
+    "save_wall": "#e8f0ff",
+    "gold_accent": "#e6c35c",
+    "silver_bevel": "#c8d6f0",
+    "text_primary": "#e8f0ff",
+    "text_muted": "#9ab4e8",
+    "text_sealed": "#92a7d1"
+  },
+  "wings": [
+    {
+      "id": "castle-keep",
+      "layer": "normal",
+      "status": "hub",
+      "project": "order-afk",
+      "names": {
+        "tr": "Taht Odası",
+        "en": "Castle Keep"
+      },
+      "tagline": {
+        "tr": "Şatonun zirvesi; tahtta okuyan gezgin, aşağıda yanıp sönen AFK imleci.",
+        "en": "Castle apex; cloaked traveller reading on the throne, blinking AFK cursor below."
+      },
+      "chambers": [
+        { "id": "keep-spire", "x": 21, "y": 0, "w": 2, "h": 1 },
+        { "id": "keep-throne", "x": 19, "y": 1, "w": 6, "h": 3 }
+      ],
+      "save_room": {
+        "id": "keep-save",
+        "x": 18,
+        "y": 1
+      },
+      "markers": [
+        { "type": "afk_cursor", "x": 21, "y": 2 }
+      ],
+      "labels": {
+        "tr": {
+          "x": 223,
+          "y": 30,
+          "align": "start",
+          "lines": ["TAHT ODASI", "ORDER-AFK"],
+          "box": { "x": 223, "y": 30, "w": 57, "h": 19 },
+          "target": { "x": 218, "y": 42 }
+        },
+        "en": {
+          "x": 223,
+          "y": 30,
+          "align": "start",
+          "lines": ["CASTLE KEEP", "ORDER-AFK"],
+          "box": { "x": 223, "y": 30, "w": 62, "h": 19 },
+          "target": { "x": 218, "y": 42 }
+        }
+      }
+    },
+    {
+      "id": "royal-chapel",
+      "layer": "normal",
+      "status": "active",
+      "project": "Prosona",
+      "repo_url": "https://github.com/order-afk/prosona",
+      "license": "GPL-3.0",
+      "stack": ["Kotlin", "Jetpack Compose"],
+      "names": {
+        "tr": "Şapel",
+        "en": "Royal Chapel"
+      },
+      "tagline": {
+        "tr": "EPUB ve PDF'leri 22 dilde çevrimdışı sesli okuyan Android uygulaması.",
+        "en": "Offline Android reader that voices EPUB and PDF books in 22 languages."
+      },
+      "chambers": [
+        { "id": "chapel-steeple", "x": 6, "y": 1, "w": 2, "h": 3 },
+        { "id": "chapel-choir", "x": 8, "y": 3, "w": 5, "h": 1 },
+        { "id": "chapel-nave", "x": 5, "y": 4, "w": 8, "h": 2 }
+      ],
+      "save_room": {
+        "id": "chapel-save",
+        "x": 4,
+        "y": 5
+      },
+      "labels": {
+        "tr": {
+          "x": 88,
+          "y": 29,
+          "align": "start",
+          "lines": ["ŞAPEL", "PROSONA"],
+          "box": { "x": 88, "y": 29, "w": 46, "h": 20 },
+          "target": { "x": 82, "y": 42 }
+        },
+        "en": {
+          "x": 88,
+          "y": 30,
+          "align": "start",
+          "lines": ["ROYAL CHAPEL", "PROSONA"],
+          "box": { "x": 88, "y": 30, "w": 67, "h": 19 },
+          "target": { "x": 82, "y": 42 }
+        }
+      }
+    },
+    {
+      "id": "long-library",
+      "layer": "normal",
+      "status": "active",
+      "project": "Farabi",
+      "repo_url": "https://github.com/order-afk/farabi",
+      "license": "AGPL-3.0",
+      "stack": ["TypeScript", "Fastify", "PostgreSQL"],
+      "names": {
+        "tr": "Kütüphane",
+        "en": "Long Library"
+      },
+      "tagline": {
+        "tr": "İnternetsiz yerel ağda çalışan okul kütüphanesi ve okuma günlüğü platformu.",
+        "en": "Offline school library management and student reading journal platform."
+      },
+      "chambers": [
+        { "id": "library-upper-stacks", "x": 30, "y": 8, "w": 9, "h": 1 },
+        { "id": "library-main-hall", "x": 29, "y": 9, "w": 10, "h": 2 },
+        { "id": "library-lower-stacks", "x": 30, "y": 11, "w": 8, "h": 1 }
+      ],
+      "save_room": {
+        "id": "library-save",
+        "x": 39,
+        "y": 8
+      },
+      "labels": {
+        "tr": {
+          "x": 284,
+          "y": 129,
+          "align": "middle",
+          "lines": ["KÜTÜPHANE", "FARABİ"],
+          "box": { "x": 284, "y": 129, "w": 52, "h": 20 },
+          "target": { "x": 310, "y": 126 }
+        },
+        "en": {
+          "x": 278,
+          "y": 129,
+          "align": "middle",
+          "lines": ["LONG LIBRARY", "FARABI"],
+          "box": { "x": 278, "y": 129, "w": 64, "h": 19 },
+          "target": { "x": 310, "y": 126 }
+        }
+      }
+    },
+    {
+      "id": "colosseum",
+      "layer": "normal",
+      "status": "active",
+      "project": "Etona",
+      "repo_url": "https://github.com/order-afk/etona",
+      "license": "GPL-3.0",
+      "stack": ["Kotlin", "Jetpack Compose", "Media3"],
+      "names": {
+        "tr": "Kolezyum",
+        "en": "Colosseum"
+      },
+      "tagline": {
+        "tr": "Android telefon, tablet ve TV kutuları için reklamsız canlı TV uygulaması.",
+        "en": "Ad-free live TV app for Android phones, tablets, and TV boxes."
+      },
+      "chambers": [
+        { "id": "colosseum-arena", "x": 17, "y": 8, "w": 8, "h": 3 }
+      ],
+      "annexes": [
+        {
+          "id": "etona-data",
+          "layer": "normal",
+          "status": "annex",
+          "project": "etona-data",
+          "repo_url": "https://github.com/order-afk/etona-data",
+          "names": {
+            "tr": "etona-data",
+            "en": "etona-data"
+          },
+          "chambers": [
+            { "id": "annex-etona-data", "x": 25, "y": 12, "w": 3, "h": 2 }
+          ],
+          "labels": {
+            "tr": {
+              "x": 213,
+              "y": 145,
+              "align": "middle",
+              "lines": ["ETONA-DATA"],
+              "box": { "x": 213, "y": 145, "w": 57, "h": 11 },
+              "target": { "x": 230, "y": 142 }
+            },
+            "en": {
+              "x": 213,
+              "y": 145,
+              "align": "middle",
+              "lines": ["ETONA-DATA"],
+              "box": { "x": 213, "y": 145, "w": 57, "h": 11 },
+              "target": { "x": 230, "y": 142 }
+            }
+          }
+        }
+      ],
+      "labels": {
+        "tr": {
+          "x": 200,
+          "y": 68,
+          "align": "middle",
+          "lines": ["KOLEZYUM", "ETONA"],
+          "box": { "x": 200, "y": 68, "w": 51, "h": 19 },
+          "target": { "x": 214, "y": 94 }
+        },
+        "en": {
+          "x": 200,
+          "y": 68,
+          "align": "middle",
+          "lines": ["COLOSSEUM", "ETONA"],
+          "box": { "x": 200, "y": 68, "w": 56, "h": 19 },
+          "target": { "x": 214, "y": 94 }
+        }
+      }
+    },
+    {
+      "id": "clock-tower",
+      "layer": "normal",
+      "status": "wip",
+      "project": "Wrenvox",
+      "repo_url": "https://github.com/order-afk/wrenvox",
+      "license": "Apache-2.0",
+      "stack": ["Android TTS", "Offline Voice"],
+      "badge": {
+        "tr": "[YAPIMDA]",
+        "en": "[WIP]"
+      },
+      "names": {
+        "tr": "Saat Kulesi",
+        "en": "Clock Tower"
+      },
+      "tagline": {
+        "tr": "Android için hafif, tamamen çevrimdışı ortak Türkçe ses motoru.",
+        "en": "Lightweight, fully offline shared Turkish voice engine for Android."
+      },
+      "chambers": [
+        { "id": "clock-belfry", "x": 34, "y": 1, "w": 4, "h": 2 },
+        { "id": "clock-face", "x": 33, "y": 3, "w": 6, "h": 3 }
+      ],
+      "labels": {
+        "tr": {
+          "x": 338,
+          "y": 29,
+          "align": "start",
+          "lines": ["SAAT KULESİ", "WRENVOX", "[YAPIMDA]"],
+          "box": { "x": 338, "y": 29, "w": 64, "h": 28 },
+          "target": { "x": 322, "y": 43 }
+        },
+        "en": {
+          "x": 338,
+          "y": 30,
+          "align": "start",
+          "lines": ["CLOCK TOWER", "WRENVOX", "[WIP]"],
+          "box": { "x": 338, "y": 30, "w": 64, "h": 27 },
+          "target": { "x": 322, "y": 43 }
+        }
+      }
+    },
+    {
+      "id": "underground-caverns",
+      "layer": "normal",
+      "status": "active",
+      "project": "bt-gps-deck",
+      "repo_url": "https://github.com/order-afk/bt-gps-deck",
+      "license": "GPL-3.0",
+      "stack": ["Kotlin", "Jetpack Compose", "Bluetooth"],
+      "names": {
+        "tr": "Yeraltı Mağaraları",
+        "en": "Underground Caverns"
+      },
+      "short_names": {
+        "tr": "Yeraltı",
+        "en": "Caverns"
+      },
+      "tagline": {
+        "tr": "GPS'siz tabletleri Bluetooth konum köprüsüyle çevrimdışı navigasyona çevirir.",
+        "en": "Turns GPS-less tablets into offline car navigation via Bluetooth location relay."
+      },
+      "chambers": [
+        { "id": "caverns-landing", "x": 19, "y": 15, "w": 5, "h": 1 },
+        { "id": "caverns-lake", "x": 16, "y": 16, "w": 15, "h": 2 },
+        { "id": "caverns-abyss", "x": 20, "y": 18, "w": 8, "h": 1 }
+      ],
+      "save_room": {
+        "id": "caverns-save",
+        "x": 15,
+        "y": 16
+      },
+      "labels": {
+        "tr": {
+          "x": 154,
+          "y": 189,
+          "align": "middle",
+          "lines": ["YERALTI MAĞARALARI", "BT-GPS-DECK"],
+          "box": { "x": 154, "y": 189, "w": 96, "h": 21 },
+          "target": { "x": 202, "y": 182 }
+        },
+        "en": {
+          "x": 148,
+          "y": 190,
+          "align": "middle",
+          "lines": ["UNDERGROUND CAVERNS", "BT-GPS-DECK"],
+          "box": { "x": 148, "y": 190, "w": 106, "h": 19 },
+          "target": { "x": 202, "y": 182 }
+        }
+      }
+    },
+    {
+      "id": "alchemy-lab",
+      "layer": "normal",
+      "status": "sealed",
+      "names": {
+        "tr": "Simya Laboratuvarı",
+        "en": "Alchemy Lab"
+      },
+      "chambers": [
+        { "id": "alchemy-upper", "x": 4, "y": 8, "w": 6, "h": 2 },
+        { "id": "alchemy-lower", "x": 3, "y": 10, "w": 6, "h": 2 }
+      ],
+      "labels": {
+        "tr": {
+          "x": 10,
+          "y": 132,
+          "align": "middle",
+          "lines": ["SİMYA LABORATUVARI", "[MÜHÜRLÜ]"],
+          "box": { "x": 10, "y": 132, "w": 96, "h": 21 },
+          "target": { "x": 58, "y": 126 }
+        },
+        "en": {
+          "x": 24,
+          "y": 133,
+          "align": "middle",
+          "lines": ["ALCHEMY LAB", "[SEALED]"],
+          "box": { "x": 24, "y": 133, "w": 64, "h": 19 },
+          "target": { "x": 58, "y": 126 }
+        }
+      }
+    },
+    {
+      "id": "outer-wall",
+      "layer": "normal",
+      "status": "sealed",
+      "names": {
+        "tr": "Dış Sur",
+        "en": "Outer Wall"
+      },
+      "chambers": [
+        { "id": "outer-wall-upper", "x": 43, "y": 7, "w": 3, "h": 3 },
+        { "id": "outer-wall-mid", "x": 43, "y": 10, "w": 3, "h": 2 },
+        { "id": "outer-wall-lower", "x": 43, "y": 12, "w": 3, "h": 3 }
+      ],
+      "labels": {
+        "tr": {
+          "x": 346,
+          "y": 60,
+          "align": "middle",
+          "lines": ["DIŞ SUR", "[MÜHÜRLÜ]"],
+          "box": { "x": 346, "y": 60, "w": 55, "h": 21 },
+          "target": { "x": 374, "y": 86 }
+        },
+        "en": {
+          "x": 344,
+          "y": 61,
+          "align": "middle",
+          "lines": ["OUTER WALL", "[SEALED]"],
+          "box": { "x": 344, "y": 61, "w": 60, "h": 19 },
+          "target": { "x": 374, "y": 86 }
+        }
+      }
+    },
+    {
+      "id": "cellar",
+      "layer": "normal",
+      "status": "sealed",
+      "names": {
+        "tr": "Mahzen",
+        "en": "Cellar"
+      },
+      "chambers": [
+        { "id": "cellar-upper", "x": 5, "y": 16, "w": 6, "h": 1 },
+        { "id": "cellar-lower", "x": 4, "y": 17, "w": 7, "h": 2 }
+      ],
+      "labels": {
+        "tr": {
+          "x": 46,
+          "y": 189,
+          "align": "middle",
+          "lines": ["MAHZEN", "[MÜHÜRLÜ]"],
+          "box": { "x": 46, "y": 189, "w": 55, "h": 21 },
+          "target": { "x": 74, "y": 182 }
+        },
+        "en": {
+          "x": 48,
+          "y": 190,
+          "align": "middle",
+          "lines": ["CELLAR", "[SEALED]"],
+          "box": { "x": 48, "y": 190, "w": 50, "h": 19 },
+          "target": { "x": 74, "y": 182 }
+        }
+      }
+    },
+    {
+      "id": "catacombs",
+      "layer": "normal",
+      "status": "sealed",
+      "names": {
+        "tr": "Katakomplar",
+        "en": "Catacombs"
+      },
+      "chambers": [
+        { "id": "catacombs-upper", "x": 37, "y": 15, "w": 6, "h": 1 },
+        { "id": "catacombs-crypt", "x": 36, "y": 16, "w": 8, "h": 2 },
+        { "id": "catacombs-tomb", "x": 38, "y": 18, "w": 5, "h": 1 }
+      ],
+      "labels": {
+        "tr": {
+          "x": 308,
+          "y": 189,
+          "align": "middle",
+          "lines": ["KATAKOMPLAR", "[MÜHÜRLÜ]"],
+          "box": { "x": 308, "y": 189, "w": 64, "h": 21 },
+          "target": { "x": 340, "y": 182 }
+        },
+        "en": {
+          "x": 310,
+          "y": 190,
+          "align": "middle",
+          "lines": ["CATACOMBS", "[SEALED]"],
+          "box": { "x": 310, "y": 190, "w": 58, "h": 19 },
+          "target": { "x": 340, "y": 182 }
+        }
+      }
+    }
+  ],
+  "passages": [
+    {
+      "id": "corr-keep-chapel",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 13,
+      "y": 3,
+      "w": 6,
+      "h": 1
+    },
+    {
+      "id": "corr-keep-clock",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 25,
+      "y": 3,
+      "w": 8,
+      "h": 1
+    },
+    {
+      "id": "shaft-keep-colosseum",
+      "layer": "normal",
+      "kind": "shaft",
+      "x": 21,
+      "y": 4,
+      "w": 1,
+      "h": 4
+    },
+    {
+      "id": "shaft-chapel-west",
+      "layer": "normal",
+      "kind": "shaft",
+      "x": 12,
+      "y": 6,
+      "w": 1,
+      "h": 4
+    },
+    {
+      "id": "corr-west-alchemy",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 10,
+      "y": 9,
+      "w": 2,
+      "h": 1
+    },
+    {
+      "id": "corr-west-colosseum",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 13,
+      "y": 9,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "id": "shaft-west-cellar",
+      "layer": "normal",
+      "kind": "shaft",
+      "x": 12,
+      "y": 10,
+      "w": 1,
+      "h": 7
+    },
+    {
+      "id": "corr-shaft-cellar",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 11,
+      "y": 16,
+      "w": 1,
+      "h": 1
+    },
+    {
+      "id": "corr-colosseum-annex",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 24,
+      "y": 11,
+      "w": 1,
+      "h": 2
+    },
+    {
+      "id": "corr-colosseum-library",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 25,
+      "y": 9,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "id": "shaft-library-clock",
+      "layer": "normal",
+      "kind": "shaft",
+      "x": 36,
+      "y": 6,
+      "w": 1,
+      "h": 2
+    },
+    {
+      "id": "corr-library-outer-wall",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 39,
+      "y": 10,
+      "w": 4,
+      "h": 1
+    },
+    {
+      "id": "shaft-colosseum-caverns",
+      "layer": "normal",
+      "kind": "shaft",
+      "x": 21,
+      "y": 11,
+      "w": 1,
+      "h": 4
+    },
+    {
+      "id": "corr-caverns-catacombs",
+      "layer": "normal",
+      "kind": "corridor",
+      "x": 31,
+      "y": 17,
+      "w": 5,
+      "h": 1
+    }
+  ],
+  "doorways": [
+    { "id": "door-keep-spire-w", "from": [21, 0], "to": [21, 1], "type": "open" },
+    { "id": "door-keep-spire-e", "from": [22, 0], "to": [22, 1], "type": "open" },
+    { "id": "door-keep-save", "from": [18, 1], "to": [19, 1], "type": "open" },
+
+    { "id": "door-chapel-steeple-choir", "from": [7, 3], "to": [8, 3], "type": "open" },
+    { "id": "door-chapel-steeple-nave", "from": [7, 3], "to": [7, 4], "type": "open" },
+    { "id": "door-chapel-choir-nave", "from": [10, 3], "to": [10, 4], "type": "open" },
+    { "id": "door-chapel-save", "from": [4, 5], "to": [5, 5], "type": "open" },
+
+    { "id": "door-clock-belfry-w", "from": [35, 2], "to": [35, 3], "type": "open" },
+    { "id": "door-clock-belfry-e", "from": [36, 2], "to": [36, 3], "type": "open" },
+
+    { "id": "door-library-upper-mid-w", "from": [31, 8], "to": [31, 9], "type": "open" },
+    { "id": "door-library-upper-mid-e", "from": [37, 8], "to": [37, 9], "type": "open" },
+    { "id": "door-library-mid-lower-w", "from": [32, 10], "to": [32, 11], "type": "open" },
+    { "id": "door-library-mid-lower-e", "from": [36, 10], "to": [36, 11], "type": "open" },
+    { "id": "door-library-save", "from": [38, 8], "to": [39, 8], "type": "open" },
+
+    { "id": "door-caverns-landing-lake", "from": [21, 15], "to": [21, 16], "type": "open" },
+    { "id": "door-caverns-lake-abyss", "from": [23, 17], "to": [23, 18], "type": "open" },
+    { "id": "door-caverns-save", "from": [15, 16], "to": [16, 16], "type": "open" },
+
+    { "id": "door-alchemy-internal", "from": [6, 9], "to": [6, 10], "type": "open" },
+    { "id": "door-outer-wall-upper-mid", "from": [44, 9], "to": [44, 10], "type": "open" },
+    { "id": "door-outer-wall-mid-lower", "from": [44, 11], "to": [44, 12], "type": "open" },
+    { "id": "door-cellar-internal", "from": [8, 16], "to": [8, 17], "type": "open" },
+    { "id": "door-catacombs-upper-crypt", "from": [39, 15], "to": [39, 16], "type": "open" },
+    { "id": "door-catacombs-crypt-tomb", "from": [40, 17], "to": [40, 18], "type": "open" },
+
+    { "id": "door-chapel-bridge", "from": [12, 3], "to": [13, 3], "type": "open" },
+    { "id": "door-bridge-keep", "from": [18, 3], "to": [19, 3], "type": "open" },
+
+    { "id": "door-keep-east-bridge", "from": [24, 3], "to": [25, 3], "type": "open" },
+    { "id": "door-east-bridge-clock", "from": [32, 3], "to": [33, 3], "type": "locked" },
+
+    { "id": "door-keep-central-shaft", "from": [21, 3], "to": [21, 4], "type": "open" },
+    { "id": "door-central-shaft-colosseum", "from": [21, 7], "to": [21, 8], "type": "open" },
+
+    { "id": "door-chapel-west-shaft", "from": [12, 5], "to": [12, 6], "type": "open" },
+    { "id": "door-west-shaft-alchemy-corr", "from": [11, 9], "to": [12, 9], "type": "open" },
+    { "id": "door-alchemy-sealed", "from": [9, 9], "to": [10, 9], "type": "sealed" },
+
+    { "id": "door-west-shaft-colosseum-corr", "from": [12, 9], "to": [13, 9], "type": "open" },
+    { "id": "door-colosseum-corr-arena", "from": [16, 9], "to": [17, 9], "type": "open" },
+
+    { "id": "door-west-shaft-cellar-shaft", "from": [12, 9], "to": [12, 10], "type": "open" },
+    { "id": "door-cellar-shaft-corr", "from": [11, 16], "to": [12, 16], "type": "open" },
+    { "id": "door-cellar-sealed", "from": [10, 16], "to": [11, 16], "type": "sealed" },
+
+    { "id": "door-colosseum-annex-corr", "from": [24, 10], "to": [24, 11], "type": "open" },
+    { "id": "door-annex-corr-etona-data", "from": [24, 12], "to": [25, 12], "type": "open" },
+
+    { "id": "door-colosseum-library-corr", "from": [24, 9], "to": [25, 9], "type": "open" },
+    { "id": "door-library-corr-main", "from": [28, 9], "to": [29, 9], "type": "open" },
+
+    { "id": "door-library-clock-shaft", "from": [36, 7], "to": [36, 8], "type": "open" },
+    { "id": "door-clock-shaft-locked", "from": [36, 5], "to": [36, 6], "type": "locked" },
+
+    { "id": "door-library-outer-bridge", "from": [38, 10], "to": [39, 10], "type": "open" },
+    { "id": "door-outer-wall-sealed", "from": [42, 10], "to": [43, 10], "type": "sealed" },
+
+    { "id": "door-colosseum-fissure", "from": [21, 10], "to": [21, 11], "type": "open" },
+    { "id": "door-fissure-caverns", "from": [21, 14], "to": [21, 15], "type": "open" },
+
+    { "id": "door-caverns-catacombs-corr", "from": [30, 17], "to": [31, 17], "type": "open" },
+    { "id": "door-catacombs-sealed", "from": [35, 17], "to": [36, 17], "type": "sealed" }
+  ]
+}
